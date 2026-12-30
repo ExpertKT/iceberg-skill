@@ -1,0 +1,19 @@
+{
+  "name": "iceberg-skill",
+  "version": "1.0.0",
+  "description": "A structured 4-stage root-cause analysis, blind-spot hunting, pre-mortem, and scope-pruning skill for AI coding agents.",
+  "author": {
+    "name": "ExpertKT",
+    "url": "https://github.com/ExpertKT"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/ExpertKT/iceberg-skill",
+  "keywords": [
+    "agent-skills",
+    "root-cause-analysis",
+    "blind-spots",
+    "pre-mortem",
+    "scope-pruning",
+    "debugging"
+  ]
+}

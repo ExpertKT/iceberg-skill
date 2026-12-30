@@ -1,17 +1,15 @@
 <div align="center">
 
-# 🧊 Iceberg Skill
+<img src="assets/social-preview.svg" alt="Iceberg Skill Banner" width="100%" />
 
-**A structured 4-stage root-cause analysis, blind-spot hunting, and scope-pruning skill for AI coding agents.**
+<br/>
 
-*Stop patching symptoms. Surface the root causes, hunt what breaks 3 months from now, cut over-engineering, and lock the invariants.*
-
+[![Release](https://img.shields.io/github/v/release/ExpertKT/iceberg-skill?color=0891b2&label=Release)](https://github.com/ExpertKT/iceberg-skill/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Format: SKILL.md](https://img.shields.io/badge/Format-SKILL.md-0f172a.svg)](SKILL.md)
-[![Domains: 4 Lenses](https://img.shields.io/badge/Domain%20Lenses-4-0891b2.svg)](#domain-lenses)
-[![Works with](https://img.shields.io/badge/Works%20with-Claude%20Code%20%7C%20Cursor%20%7C%20Antigravity-6366f1.svg)](#install)
+[![Domains: 4 Lenses](https://img.shields.io/badge/Domain%20Lenses-4-0284c7.svg)](#domain-lenses)
 
-[Why Iceberg](#why-iceberg) · [The 4-Stage Loop](#the-4-stage-loop) · [Domain Lenses](#domain-lenses) · [Field Example](#field-example) · [Install](#install)
+[Why Iceberg](#why-iceberg) · [The 4-Stage Loop](#the-4-stage-loop) · [Domain Lenses](#domain-lenses) · [Field Example](#field-example) · [Install](#install) · [Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md)
 
 </div>
 
@@ -77,7 +75,7 @@ The core `SKILL.md` is domain-agnostic. Load **only** the matching lens when you
 
 ## Install
 
-Clone directly into your agent's skills directory:
+Clone directly into your agent's skills directory (or install via plugin metadata in [`.claude-plugin/plugin.json`](.claude-plugin/plugin.json)):
 
 ```bash
 # Generic Agent Skills root
