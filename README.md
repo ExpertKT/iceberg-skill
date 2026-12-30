@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/social-preview-zh.svg?v=1" alt="冰山 Skill 封面图" width="100%" />
+<img src="assets/social-preview-zh.png?v=2" alt="冰山 Skill 封面图" width="100%" />
 
 <br/>
 

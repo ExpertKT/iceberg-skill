@@ -9,7 +9,7 @@
   <line x1="720" y1="48" x2="720" y2="592" stroke="#D5D2C8" stroke-width="1"/>
 
   <!-- Top metadata bar (aligned to 48px + 32px = 80px horizontal grid) -->
-  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#5A5E63" letter-spacing="1.4">
+  <g font-family="'Cascadia Mono', 'Consolas', monospace" font-size="12" fill="#5A5E63" letter-spacing="1.4">
     <text x="80" y="96" font-weight="600" fill="#181A1D">ICEBERG SKILL</text>
     <text x="218" y="96">·</text>
     <text x="234" y="96">TECHNICAL AUDIT WORKFLOW</text>
@@ -22,8 +22,8 @@
   <!-- Left column: restrained hierarchy, single focal point -->
   <g transform="translate(80, 0)">
     <!-- Display title -->
-    <text x="0" y="220" font-family="Georgia, 'Times New Roman', serif" font-size="76" font-weight="700" fill="#141619" letter-spacing="-1.5">Iceberg</text>
-    <text x="0" y="268" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="400" fill="#3B3F45">Stop patching symptoms. Audit the system.</text>
+    <text x="0" y="220" font-family="'Palatino Linotype', 'Baskerville Old Face', 'Georgia', serif" font-size="82" font-weight="700" fill="#141619" letter-spacing="-1">Iceberg</text>
+    <text x="0" y="268" font-family="'Bahnschrift', 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="400" fill="#3E434A" letter-spacing="0.2">Stop patching symptoms. Audit the system.</text>
 
     <!-- Thin horizontal rule separating title group from structured list -->
     <line x1="0" y1="304" x2="592" y2="304" stroke="#181A1D" stroke-width="1.5"/>
@@ -31,31 +31,31 @@
     <!-- 4-stage tabular index (no cards, no capsules, strict alignment) -->
     <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16">
       <!-- Row 01 -->
-      <text x="0" y="346" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="600" fill="#2B5B78">01</text>
+      <text x="0" y="346" font-family="'Cascadia Mono', 'Consolas', monospace" font-size="13" font-weight="600" fill="#2B5B78">01</text>
       <text x="40" y="346" font-weight="600" fill="#141619">Root Causes</text>
-      <text x="196" y="346" fill="#5A5E63" font-size="15">Evidence-only trace; unverified marked</text>
+      <text x="196" y="346" fill="#545A62" font-size="14.5">Evidence-only trace; unverified marked</text>
       <line x1="0" y1="364" x2="592" y2="364" stroke="#DFDDD5" stroke-width="1"/>
 
       <!-- Row 02 -->
-      <text x="0" y="400" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="600" fill="#2B5B78">02</text>
+      <text x="0" y="400" font-family="'Cascadia Mono', 'Consolas', monospace" font-size="13" font-weight="600" fill="#2B5B78">02</text>
       <text x="40" y="400" font-weight="600" fill="#141619">Blind Spots</text>
-      <text x="196" y="400" fill="#5A5E63" font-size="15">3-month pre-mortem &amp; cross-layer scan</text>
+      <text x="196" y="400" fill="#545A62" font-size="14.5">3-month pre-mortem &amp; cross-layer scan</text>
       <line x1="0" y1="418" x2="592" y2="418" stroke="#DFDDD5" stroke-width="1"/>
 
       <!-- Row 03 -->
-      <text x="0" y="454" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="600" fill="#2B5B78">03</text>
+      <text x="0" y="454" font-family="'Cascadia Mono', 'Consolas', monospace" font-size="13" font-weight="600" fill="#2B5B78">03</text>
       <text x="40" y="454" font-weight="600" fill="#141619">Scope Prune</text>
-      <text x="196" y="454" fill="#5A5E63" font-size="15">Catch backfires; hard P0 / P1 / P2 cut</text>
+      <text x="196" y="454" fill="#545A62" font-size="14.5">Catch backfires; hard P0 / P1 / P2 cut</text>
       <line x1="0" y1="472" x2="592" y2="472" stroke="#DFDDD5" stroke-width="1"/>
 
       <!-- Row 04 -->
-      <text x="0" y="508" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="600" fill="#2B5B78">04</text>
+      <text x="0" y="508" font-family="'Cascadia Mono', 'Consolas', monospace" font-size="13" font-weight="600" fill="#2B5B78">04</text>
       <text x="40" y="508" font-weight="600" fill="#141619">Guardrails</text>
-      <text x="196" y="508" fill="#5A5E63" font-size="15">Automated assertions &amp; live verify</text>
+      <text x="196" y="508" fill="#545A62" font-size="14.5">Automated assertions &amp; live verify</text>
     </g>
 
     <!-- Bottom metadata: sharp 2px square-corner domain tags, not pills -->
-    <g transform="translate(0, 540)" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#3B3F45">
+    <g transform="translate(0, 540)" font-family="'Cascadia Mono', 'Consolas', monospace" font-size="11.5" fill="#3B3F45">
       <text x="0" y="18" fill="#5A5E63">LENSES:</text>
       <rect x="68" y="2" width="76" height="22" rx="2" fill="#EAE8E1"/>
       <text x="106" y="17" text-anchor="middle">gamedev</text>
