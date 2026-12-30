@@ -4,6 +4,7 @@
 
 <br/>
 
+[![Validate Skill](https://github.com/ExpertKT/iceberg-skill/actions/workflows/validate.yml/badge.svg)](https://github.com/ExpertKT/iceberg-skill/actions/workflows/validate.yml)
 [![Release](https://img.shields.io/github/v/release/ExpertKT/iceberg-skill?color=0891b2&label=Release)](https://github.com/ExpertKT/iceberg-skill/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Format: SKILL.md](https://img.shields.io/badge/Format-SKILL.md-0f172a.svg)](SKILL.md)
