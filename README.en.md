@@ -11,7 +11,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-181a1d.svg)](LICENSE)
 [![Format: SKILL.md](https://img.shields.io/badge/Format-SKILL.md-5a5e63.svg)](SKILL.md)
 
-[Why Iceberg](#why-iceberg) · [The 4-Stage Loop](#the-4-stage-loop) · [Domain Lenses](#domain-lenses) · [Field Example](#field-example) · [Install](#install) · [Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md)
+[Why Iceberg](#why-iceberg) · [The 4-Stage Loop](#the-4-stage-loop) · [Domain Lenses](#domain-lenses) · [Install](#install) · [Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md)
 
 </div>
 
@@ -59,19 +59,6 @@ The core `SKILL.md` is domain-agnostic. Load **only** the matching lens when you
 | **Web / Backend / API** | [`references/web-backend.md`](references/web-backend.md) | Timezone/rounding drift, race conditions, non-idempotent retries, N+1 queries, cache invalidation, silent exception swallows |
 | **AI / LLM / Agents** | [`references/ai-agents.md`](references/ai-agents.md) | Prompt/rule rot, negation traps, flaky MCP/UI bridges, unisolated parallel edits, hallucinated verification, runaway loops |
 | **Data / ETL / Warehouses** | [`references/data-pipeline.md`](references/data-pipeline.md) | Join fan-out, grain mismatches, late-arriving data, backfill duplication, full-table scans, missing freshness checks |
-
----
-
-## Field Example
-
-*Distilled from a real Godot 4.8 HD-2D vertical slice audit where renders looked "flat, muddy, and slightly wrong":*
-
-| Surface Symptom | Iceberg Root Cause Found | Fix (P0) |
-|---|---|---|
-| "Stonework looks like it has no normal map" | Shader fed `[-1, 1]` normals into `[0, 1]` `NORMAL_MAP` and applied `normal_strength` twice | Fix mapping + verify Linear / OpenGL `+Y` import |
-| "3D world looks blurry and doesn't match pixel hero" | Downscaling to `480×270` crushed detail while hero sprite was `50 px/m` (`90 px = 1.80 m`) | Native `960×540` + exact camera lock (`FOV 34° / Z = 17.66 m`) for 1:1 pixel parity |
-| "Player is shorter than the bridge railing" | `offset.y` was 16 px short (feet sank `0.33 m`) + low wide-angle camera magnified `1.26 m` front rail | Re-ground feet (`offset.y = 68`), lower front rail to `0.65–0.70 m`, keep rear rail `1.20 m` |
-| "Lighting flips wrong when character turns left" | `flip_h = true` mirrored albedo without inverting normal-map X | Pass `facing_sign` uniform and flip `n_map.x` |
 
 ---
 

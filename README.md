@@ -11,7 +11,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-181a1d.svg)](LICENSE)
 [![Format: SKILL.md](https://img.shields.io/badge/Format-SKILL.md-5a5e63.svg)](SKILL.md)
 
-[为什么做冰山](#为什么做冰山) · [四步闭环](#四步闭环) · [领域透镜](#领域透镜) · [实战案例](#实战案例) · [安装使用](#安装使用) · [参与贡献](CONTRIBUTING.md) · [更新日志](CHANGELOG.md)
+[为什么做冰山](#为什么做冰山) · [四步闭环](#四步闭环) · [领域透镜](#领域透镜) · [安装使用](#安装使用) · [参与贡献](CONTRIBUTING.md) · [更新日志](CHANGELOG.md)
 
 </div>
 
@@ -59,19 +59,6 @@ flowchart LR
 | **Web / 后端 / API** | [`references/web-backend.md`](references/web-backend.md) | 时区与精度漂移、竞态条件、非幂等重试、N+1 查询、缓存失效、静默吞异常 |
 | **AI / LLM / Agent** | [`references/ai-agents.md`](references/ai-agents.md) | 规则腐化与否定陷阱、MCP/工具桥掉线、并行文件冲突、无证据断言、死循环与额度失控 |
 | **数据 / ETL / 数仓** | [`references/data-pipeline.md`](references/data-pipeline.md) | Join 膨胀、粒度错配、迟到数据、回填重复、全表扫描、缺新鲜度校验 |
-
----
-
-## 实战案例
-
-*提炼自一次真实的 Godot 4.8 HD-2D 垂直切片审计（当时画面「平、糊、比例怪」）：*
-
-| 表面症状 | 冰山挖出的真根因 | P0 根治方案 |
-|---|---|---|
-| 「砖墙看着像没有法线贴图」 | Shader 把 `[-1, 1]` 法线直接塞进 `[0, 1]` 的 `NORMAL_MAP`，且强度乘了两次 | 修正映射并核查 Linear / OpenGL `+Y` 导入 |
-| 「3D 场景发糊，和像素主角不搭」 | 强行降采到 `480×270` 压碎细节，而主角实际密度为 `50 px/m`（`90 px = 1.80 m`） | 改原生 `960×540` + 精确锁死机位 `FOV 34° / Z = 17.66 m` 实现 1:1 像素对齐 |
-| 「主角居然还没栏杆高」 | `offset.y` 少了 `16 px`（脚陷 `0.33 m`）+ 低位广角放大了 `1.26 m` 前景栏杆 | 修正接地 `offset.y = 68`，前景栏杆压至 `0.65–0.70 m`，后栏杆保留 `1.20 m` |
-| 「角色转身向左后光照反了」 | `flip_h = true` 镜像了贴图，但没翻转法线 X 通道 | 传入 `facing_sign` 同步翻转 `n_map.x` |
 
 ---
 
