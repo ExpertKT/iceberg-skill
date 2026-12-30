@@ -8,121 +8,114 @@
   <!-- Vertical Swiss grid divider between editorial column and cross-section diagram -->
   <line x1="720" y1="48" x2="720" y2="592" stroke="#D5D2C8" stroke-width="1"/>
 
-  <!-- Top metadata bar (aligned to 48px + 32px = 80px horizontal grid) -->
-  <g font-family="'Cascadia Mono', 'Consolas', monospace" font-size="12" fill="#5A5E63" letter-spacing="1.4">
-    <text x="80" y="96" font-weight="600" fill="#181A1D">ICEBERG SKILL</text>
-    <text x="218" y="96">·</text>
-    <text x="234" y="96">TECHNICAL AUDIT WORKFLOW</text>
-    <text x="688" y="96" text-anchor="end">v1.0.0</text>
-    <text x="752" y="96">GITHUB.COM/EXPERTKT</text>
-    <text x="1200" y="96" text-anchor="end">SKILL.MD · MIT</text>
+  <!-- Top metadata bar (32px inner padding both columns: left 80..688, right 752..1200) -->
+  <g font-family="'Cascadia Mono', 'Consolas', monospace" font-size="12" fill="#5A5E63" letter-spacing="1.2">
+    <text x="80" y="88" font-weight="600" fill="#181A1D">ICEBERG SKILL</text>
+    <text x="206" y="88">·</text>
+    <text x="222" y="88">TECHNICAL AUDIT WORKFLOW</text>
+    <text x="688" y="88" text-anchor="end">v1.0.0</text>
+    <text x="752" y="88">GITHUB.COM/EXPERTKT</text>
+    <text x="1200" y="88" text-anchor="end">SKILL.MD · MIT</text>
   </g>
   <line x1="48" y1="120" x2="1232" y2="120" stroke="#D5D2C8" stroke-width="1"/>
 
-  <!-- Left column: restrained hierarchy, single focal point -->
+  <!-- Left column: x=80..688 (width 608px, strict 32px horizontal margins) -->
   <g transform="translate(80, 0)">
     <!-- Display title -->
-    <text x="0" y="220" font-family="'Palatino Linotype', 'Baskerville Old Face', 'Georgia', serif" font-size="82" font-weight="700" fill="#141619" letter-spacing="-1">Iceberg</text>
-    <text x="0" y="268" font-family="'Bahnschrift', 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="400" fill="#3E434A" letter-spacing="0.2">Stop patching symptoms. Audit the system.</text>
+    <text x="0" y="216" font-family="'Palatino Linotype', 'Baskerville Old Face', 'Georgia', serif" font-size="82" font-weight="700" fill="#141619" letter-spacing="-1">Iceberg</text>
+    <text x="0" y="264" font-family="'Bahnschrift', 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="400" fill="#3E434A" letter-spacing="0.2">Stop patching symptoms. Audit the system.</text>
 
-    <!-- Thin horizontal rule separating title group from structured list -->
-    <line x1="0" y1="304" x2="592" y2="304" stroke="#181A1D" stroke-width="1.5"/>
+    <!-- Full 608px rule aligned with v1.0.0 right edge -->
+    <line x1="0" y1="304" x2="608" y2="304" stroke="#181A1D" stroke-width="1.5"/>
 
-    <!-- 4-stage tabular index (no cards, no capsules, strict alignment) -->
+    <!-- 4-stage tabular index (exact 48px row pitch: 304 / 352 / 400 / 448 / 496; columns: 0 / 32 / 168) -->
     <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16">
       <!-- Row 01 -->
-      <text x="0" y="346" font-family="'Cascadia Mono', 'Consolas', monospace" font-size="13" font-weight="600" fill="#2B5B78">01</text>
-      <text x="40" y="346" font-weight="600" fill="#141619">Root Causes</text>
-      <text x="196" y="346" fill="#545A62" font-size="14.5">Evidence-only trace; unverified marked</text>
-      <line x1="0" y1="364" x2="592" y2="364" stroke="#DFDDD5" stroke-width="1"/>
+      <text x="0" y="334" font-family="'Cascadia Mono', 'Consolas', monospace" font-size="13" font-weight="600" fill="#2B5B78">01</text>
+      <text x="32" y="334" font-weight="600" fill="#141619">Root Causes</text>
+      <text x="168" y="334" fill="#545A62" font-size="14.5">Evidence-only trace; unverified marked</text>
+      <line x1="0" y1="352" x2="608" y2="352" stroke="#DFDDD5" stroke-width="1"/>
 
       <!-- Row 02 -->
-      <text x="0" y="400" font-family="'Cascadia Mono', 'Consolas', monospace" font-size="13" font-weight="600" fill="#2B5B78">02</text>
-      <text x="40" y="400" font-weight="600" fill="#141619">Blind Spots</text>
-      <text x="196" y="400" fill="#545A62" font-size="14.5">3-month pre-mortem &amp; cross-layer scan</text>
-      <line x1="0" y1="418" x2="592" y2="418" stroke="#DFDDD5" stroke-width="1"/>
+      <text x="0" y="382" font-family="'Cascadia Mono', 'Consolas', monospace" font-size="13" font-weight="600" fill="#2B5B78">02</text>
+      <text x="32" y="382" font-weight="600" fill="#141619">Blind Spots</text>
+      <text x="168" y="382" fill="#545A62" font-size="14.5">3-month pre-mortem &amp; cross-layer scan</text>
+      <line x1="0" y1="400" x2="608" y2="400" stroke="#DFDDD5" stroke-width="1"/>
 
       <!-- Row 03 -->
-      <text x="0" y="454" font-family="'Cascadia Mono', 'Consolas', monospace" font-size="13" font-weight="600" fill="#2B5B78">03</text>
-      <text x="40" y="454" font-weight="600" fill="#141619">Scope Prune</text>
-      <text x="196" y="454" fill="#545A62" font-size="14.5">Catch backfires; hard P0 / P1 / P2 cut</text>
-      <line x1="0" y1="472" x2="592" y2="472" stroke="#DFDDD5" stroke-width="1"/>
+      <text x="0" y="430" font-family="'Cascadia Mono', 'Consolas', monospace" font-size="13" font-weight="600" fill="#2B5B78">03</text>
+      <text x="32" y="430" font-weight="600" fill="#141619">Scope Prune</text>
+      <text x="168" y="430" fill="#545A62" font-size="14.5">Catch backfires; hard P0 / P1 / P2 cut</text>
+      <line x1="0" y1="448" x2="608" y2="448" stroke="#DFDDD5" stroke-width="1"/>
 
       <!-- Row 04 -->
-      <text x="0" y="508" font-family="'Cascadia Mono', 'Consolas', monospace" font-size="13" font-weight="600" fill="#2B5B78">04</text>
-      <text x="40" y="508" font-weight="600" fill="#141619">Guardrails</text>
-      <text x="196" y="508" fill="#545A62" font-size="14.5">Automated assertions &amp; live verify</text>
+      <text x="0" y="478" font-family="'Cascadia Mono', 'Consolas', monospace" font-size="13" font-weight="600" fill="#2B5B78">04</text>
+      <text x="32" y="478" font-weight="600" fill="#141619">Guardrails</text>
+      <text x="168" y="478" fill="#545A62" font-size="14.5">Automated assertions &amp; live verify</text>
+      <line x1="0" y1="496" x2="608" y2="496" stroke="#DFDDD5" stroke-width="1"/>
     </g>
 
-    <!-- Bottom metadata: sharp 2px square-corner domain tags, not pills -->
-    <g transform="translate(0, 540)" font-family="'Cascadia Mono', 'Consolas', monospace" font-size="11.5" fill="#3B3F45">
-      <text x="0" y="18" fill="#5A5E63">LENSES:</text>
-      <rect x="68" y="2" width="76" height="22" rx="2" fill="#EAE8E1"/>
-      <text x="106" y="17" text-anchor="middle">gamedev</text>
+    <!-- Bottom domain tags (y=536..560, 24px height, 32px bottom margin, 8px gap, 2px radius) -->
+    <g transform="translate(0, 536)" font-family="'Cascadia Mono', 'Consolas', monospace" font-size="11.5" fill="#3B3F45">
+      <text x="0" y="16" fill="#5A5E63">LENSES</text>
 
-      <rect x="152" y="2" width="100" height="22" rx="2" fill="#EAE8E1"/>
-      <text x="202" y="17" text-anchor="middle">web-backend</text>
+      <rect x="64" y="0" width="76" height="24" rx="2" fill="#EAE8E1"/>
+      <text x="102" y="16" text-anchor="middle">gamedev</text>
 
-      <rect x="260" y="2" width="84" height="22" rx="2" fill="#EAE8E1"/>
-      <text x="302" y="17" text-anchor="middle">ai-agents</text>
+      <rect x="148" y="0" width="100" height="24" rx="2" fill="#EAE8E1"/>
+      <text x="198" y="16" text-anchor="middle">web-backend</text>
 
-      <rect x="352" y="2" width="112" height="22" rx="2" fill="#EAE8E1"/>
-      <text x="408" y="17" text-anchor="middle">data-pipeline</text>
+      <rect x="256" y="0" width="84" height="24" rx="2" fill="#EAE8E1"/>
+      <text x="298" y="16" text-anchor="middle">ai-agents</text>
+
+      <rect x="348" y="0" width="112" height="24" rx="2" fill="#EAE8E1"/>
+      <text x="404" y="16" text-anchor="middle">data-pipeline</text>
     </g>
   </g>
 
-  <!-- Right column: architectural cross-section elevation drawing -->
+  <!-- Right column: x=720..1232 (width 512px, 32px inner margins: 32..480) -->
   <g transform="translate(720, 120)">
-    <!-- Subtle depth tint below waterline (flat matte wash, no gradient) -->
     <rect x="0" y="140" width="512" height="332" fill="#E8ECEE"/>
+    <text x="32" y="40" font-family="'Cascadia Mono', 'Consolas', monospace" font-size="11" fill="#5A5E63" letter-spacing="1.0">FIG. 01 — CROSS-SECTION ELEVATION</text>
 
-    <!-- Top header annotation inside diagram -->
-    <text x="32" y="40" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#5A5E63" letter-spacing="1">FIG. 01 — CROSS-SECTION ELEVATION</text>
+    <line x1="216" y1="64" x2="216" y2="416" stroke="#B7C1C7" stroke-width="1" stroke-dasharray="4 4"/>
 
-    <!-- Vertical centerline axis -->
-    <line x1="216" y1="64" x2="216" y2="440" stroke="#B7C1C7" stroke-width="1" stroke-dasharray="4 4"/>
-
-    <!-- Above-water tip (crisp orthographic facets, zero glow) -->
+    <!-- Above-water tip -->
     <polygon points="216,74 268,140 162,140" fill="#FFFFFF" stroke="#181A1D" stroke-width="1.5" stroke-linejoin="miter"/>
     <polygon points="216,74 268,140 216,140" fill="#E2E5E7" stroke="#181A1D" stroke-width="1.5" stroke-linejoin="miter"/>
 
-    <!-- Submerged iceberg mass (flat architectural planes) -->
-    <polygon points="162,140 216,140 216,424 148,386 108,288 124,200" fill="#3B6E8C" stroke="#181A1D" stroke-width="1.5" stroke-linejoin="miter"/>
-    <polygon points="216,140 268,140 318,220 302,324 252,402 216,424" fill="#2B5B78" stroke="#181A1D" stroke-width="1.5" stroke-linejoin="miter"/>
-    <!-- Internal stratum lines showing depth layers -->
-    <line x1="124" y1="200" x2="318" y2="220" stroke="#181A1D" stroke-width="1" opacity="0.5"/>
-    <line x1="108" y1="288" x2="302" y2="324" stroke="#181A1D" stroke-width="1" opacity="0.5"/>
-    <line x1="148" y1="386" x2="252" y2="402" stroke="#181A1D" stroke-width="1" opacity="0.5"/>
+    <!-- Submerged iceberg mass -->
+    <polygon points="162,140 216,140 216,408 148,372 108,280 124,196" fill="#3B6E8C" stroke="#181A1D" stroke-width="1.5" stroke-linejoin="miter"/>
+    <polygon points="216,140 268,140 318,216 302,316 252,388 216,408" fill="#2B5B78" stroke="#181A1D" stroke-width="1.5" stroke-linejoin="miter"/>
+    <line x1="124" y1="196" x2="318" y2="216" stroke="#181A1D" stroke-width="1" opacity="0.45"/>
+    <line x1="108" y1="280" x2="302" y2="316" stroke="#181A1D" stroke-width="1" opacity="0.45"/>
+    <line x1="148" y1="372" x2="252" y2="388" stroke="#181A1D" stroke-width="1" opacity="0.45"/>
 
     <!-- Waterline datum -->
     <line x1="0" y1="140" x2="512" y2="140" stroke="#181A1D" stroke-width="1.5"/>
-    <text x="32" y="130" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#181A1D">0.0 m</text>
+    <text x="32" y="130" font-family="'Cascadia Mono', 'Consolas', monospace" font-size="11.5" fill="#181A1D">0.0 m</text>
 
-    <!-- Leader lines + aligned right-edge labels -->
-    <g font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#181A1D">
-      <!-- Tip -->
-      <line x1="252" y1="108" x2="356" y2="108" stroke="#5A5E63" stroke-width="1"/>
+    <!-- Leader lines (uniform end x=352, labels aligned x=368, 16px gap) -->
+    <g font-family="'Cascadia Mono', 'Consolas', monospace" font-size="12" fill="#181A1D">
+      <line x1="252" y1="108" x2="352" y2="108" stroke="#5A5E63" stroke-width="1"/>
       <circle cx="252" cy="108" r="2.5" fill="#181A1D"/>
-      <text x="366" y="112" font-weight="600">SYMPTOM</text>
+      <text x="368" y="112" font-weight="600">SYMPTOM</text>
 
-      <!-- Layer 1 -->
-      <line x1="304" y1="196" x2="356" y2="196" stroke="#5A5E63" stroke-width="1"/>
-      <circle cx="304" cy="196" r="2.5" fill="#181A1D"/>
-      <text x="366" y="200" fill="#2B5B78" font-weight="600">ROOT CAUSE</text>
+      <line x1="304" y1="192" x2="352" y2="192" stroke="#5A5E63" stroke-width="1"/>
+      <circle cx="304" cy="192" r="2.5" fill="#181A1D"/>
+      <text x="368" y="196" fill="#2B5B78" font-weight="600">ROOT CAUSE</text>
 
-      <!-- Layer 2 -->
-      <line x1="312" y1="274" x2="356" y2="274" stroke="#5A5E63" stroke-width="1"/>
-      <circle cx="312" cy="274" r="2.5" fill="#181A1D"/>
-      <text x="366" y="278" fill="#2B5B78" font-weight="600">BLIND SPOTS</text>
+      <line x1="312" y1="268" x2="352" y2="268" stroke="#5A5E63" stroke-width="1"/>
+      <circle cx="312" cy="268" r="2.5" fill="#181A1D"/>
+      <text x="368" y="272" fill="#2B5B78" font-weight="600">BLIND SPOTS</text>
 
-      <!-- Layer 3 -->
-      <line x1="276" y1="364" x2="356" y2="364" stroke="#5A5E63" stroke-width="1"/>
-      <circle cx="276" cy="364" r="2.5" fill="#181A1D"/>
-      <text x="366" y="368" fill="#2B5B78" font-weight="600">P0 / P1 / P2</text>
+      <line x1="276" y1="352" x2="352" y2="352" stroke="#5A5E63" stroke-width="1"/>
+      <circle cx="276" cy="352" r="2.5" fill="#181A1D"/>
+      <text x="368" y="356" fill="#2B5B78" font-weight="600">P0 / P1 / P2</text>
     </g>
 
-    <!-- Bottom caption -->
-    <text x="32" y="452" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#5A5E63">~10% visible · ~90% structural</text>
-    <text x="480" y="452" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#5A5E63">ExpertKT</text>
+    <!-- Bottom caption (aligned with left-column bottom label baseline) -->
+    <text x="32" y="432" font-family="'Cascadia Mono', 'Consolas', monospace" font-size="11.5" fill="#5A5E63">~10% visible · ~90% structural</text>
+    <text x="480" y="432" text-anchor="end" font-family="'Cascadia Mono', 'Consolas', monospace" font-size="11.5" fill="#5A5E63">ExpertKT</text>
   </g>
 </svg>

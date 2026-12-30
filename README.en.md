@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/social-preview.png?v=3" alt="Iceberg Skill Banner" width="100%" />
+<img src="assets/social-preview.png?v=4" alt="Iceberg Skill Banner" width="100%" />
 
 <br/>
 
