@@ -13,6 +13,10 @@
 
 [Why Iceberg](#why-iceberg) · [The 4-Stage Loop](#the-4-stage-loop) · [Domain Lenses](#domain-lenses) · [Install](#install) · [Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md)
 
+<br/>
+
+<sub>*“The dignity of movement of an iceberg is due to only one-eighth of it being above water.”* — Ernest Hemingway, *Death in the Afternoon* (1932)</sub>
+
 </div>
 
 ---
